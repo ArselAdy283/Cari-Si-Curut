@@ -4,6 +4,7 @@
 #include <vector>
 #include <limits>
 #include <fstream>
+#include <string>
 
 #ifdef _WIN32
     #define CLEAR "cls"
